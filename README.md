@@ -10,7 +10,7 @@ A small banking simulation in Go that shows how concurrent access to shared data
 | `part4_race` | Two goroutines withdraw without a lock, causing a race condition and an incorrect balance. |
 | `part5_channel` | Transactions are sent through a channel to a single processor goroutine, which also tracks a bank ledger. |
 | `part6_mutex` | Concurrent withdrawals and a deposit are synchronized with `sync.Mutex` and `sync.WaitGroup`. |
-| `Screenshot` | Sample output from each part. |
+| `INFO-5100-LAB-09-SCREENSHOTS` | Sample output from each part. |
 
 ## Requirements
 
@@ -35,16 +35,16 @@ go run -race main.go
 ## Screenshots
 
 **Part 3 – Sequential:** the second withdrawal is correctly declined.
-![Part 3 output](Screenshot/part3-sequential-output.png)
+![Part 3 output](INFO-5100-LAB-09-SCREENSHOTS/part3-sequential-output.png)
 
 **Part 4 – Race condition:** both withdrawals succeed and the balance drops to -$200.
-![Part 4 output](Screenshot/part4-race-condition-output.png)
+![Part 4 output](INFO-5100-LAB-09-SCREENSHOTS/part4-race-condition-output.png)
 
 **Part 5 – Channel:** transactions are processed one at a time through a channel.
-![Part 5 output](Screenshot/part5-channel-output.png)
+![Part 5 output](INFO-5100-LAB-09-SCREENSHOTS/part5-channel-output.png)
 
 **Part 6 – Mutex:** concurrent operations finish with a correct balance of $1300.
-![Part 6 output](Screenshot/part6-mutex-output.png)
+![Part 6 output](INFO-5100-LAB-09-SCREENSHOTS/part6-mutex-output.png)
 
 ## Key Concepts
 
